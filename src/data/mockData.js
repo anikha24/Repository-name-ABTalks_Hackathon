@@ -1,38 +1,78 @@
 export const student = {
   name: "Anikha",
   track: "Full Stack Development",
-  currentDay: 12,
+  day: 12,
   totalDays: 60,
-  streak: 11,
+  streak: 12,
   completedDays: 11,
-  completion: 18,
-  rank: 24,
+  standing: "Top 18%",
 };
 
 export const todayTask = {
   day: 12,
-  title: "Build a Responsive Landing Page",
-  description:
-    "Create a mobile-first landing page using HTML, CSS and JavaScript.",
+  title: "Build a Powerful Hero Section",
+  category: "Frontend Development",
+  duration: "45–60 min",
   difficulty: "Intermediate",
-  estimatedTime: "2–3 hours",
-  skills: ["HTML", "CSS", "JavaScript"],
+
+  description:
+    "Create a modern responsive hero section for a portfolio or startup website. Focus on hierarchy, spacing, typography and a clear call-to-action.",
+
+  objectives: [
+    "Create a strong headline",
+    "Add supporting content",
+    "Build a clear CTA",
+    "Make the layout responsive",
+  ],
+
+  tip:
+    "Keep the main message short and make the primary CTA impossible to miss.",
 };
 
 export const achievements = [
   {
-    icon: "🔥",
-    title: "11 Day Streak",
-    description: "You showed up every day.",
+    icon: "🚀",
+    title: "First Ship",
+    description: "Completed your first challenge",
+    unlocked: true,
   },
   {
-    icon: "🚀",
-    title: "Fast Builder",
-    description: "Completed 10+ challenges.",
+    icon: "🔥",
+    title: "7 Day Streak",
+    description: "Stayed consistent for one week",
+    unlocked: true,
+  },
+  {
+    icon: "⚡",
+    title: "10 Day Streak",
+    description: "Reached double digits",
+    unlocked: true,
   },
   {
     icon: "🏆",
-    title: "Top 25",
-    description: "You're currently ranked #24.",
+    title: "30 Day Streak",
+    description: "Keep building to unlock",
+    unlocked: false,
+  },
+];
+
+export const stats = [
+  {
+    label: "Current streak",
+    value: "12",
+    suffix: "days",
+    icon: "🔥",
+  },
+  {
+    label: "Challenge progress",
+    value: "20",
+    suffix: "%",
+    icon: "◔",
+  },
+  {
+    label: "Days completed",
+    value: "11",
+    suffix: "/ 60",
+    icon: "✓",
   },
 ];
